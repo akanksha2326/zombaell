@@ -1,4 +1,4 @@
-# Home by Dark
+# Zombaell
 
 A 3D four-a-side soccer game for the browser: tech Twitter stereotypes as very well dressed zombies, 90 seconds, and the sun goes down as the runway runs out. The players are invented and not based on real people.
 
