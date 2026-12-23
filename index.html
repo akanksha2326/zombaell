@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Home by Dark</title>
-<meta name="claude:search" content="Home by Dark is a 3D arcade soccer game played in the browser. Two teams of invented tech Twitter stereotypes (a founder, a growth guy, a VC, a thread guy and more), all of them zombies in high fashion, play a 90 second four a side match in a park below a hillside town, and the sun goes down as the runway runs out. Players pass, lob, slide and score overhead kicks with keyboard, gamepad or touch, alone against the computer or two on one keyboard. Cartoon, toon-shaded horror comedy look with a moonlit park, mist and bats.">
+<title>Zombaell</title>
+<meta name="claude:search" content="Zombaell is a 3D arcade soccer game played in the browser. Two teams of invented tech Twitter stereotypes (a founder, a growth guy, a VC, a thread guy and more), all of them zombies in high fashion, play a 90 second four a side match in a park below a hillside town, and the sun goes down as the runway runs out. Players pass, lob, slide and score overhead kicks with keyboard, gamepad or touch, alone against the computer or two on one keyboard. Cartoon, toon-shaded horror comedy look with a moonlit park, mist and bats.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:Grandstander;font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/grandstander@5.3.1/files/grandstander-latin-wght-normal.woff2) format('woff2')}
@@ -22,9 +22,9 @@ button:focus-visible{outline:4px solid var(--red);outline-offset:3px}
 </style>
 </head>
 <body>
-<canvas id="view" aria-label="Home by Dark, a soccer match in a park"></canvas>
+<canvas id="view" aria-label="Zombaell, a soccer match in a park"></canvas>
 <canvas id="lines"></canvas>
-<div id="load"><b>Home by Dark</b><span>Chalking the lines…</span></div>
+<div id="load"><b>Zombaell</b><span>Chalking the lines…</span></div>
 <style>
 #load{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:var(--lemon);z-index:9;transition:opacity .5s}
 #load b{font-size:clamp(40px,8vw,84px);font-weight:900;font-style:italic;line-height:1}
@@ -79,8 +79,9 @@ button:focus-visible{outline:4px solid var(--red);outline-offset:3px}
 </style>
 
 <main id="menu" hidden>
-  <h1><span>Home</span> <span>by Dark</span></h1>
+  <h1><span>Zom</span><span>baell</span></h1>
   <p class="lead">Undead, four a side, dressed to kill.</p>
+  <p class="spon"><img id="mlogo" alt="Merlin AI logo" src="data:image/jpeg;base64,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">Sponsored by MerlinAI</p>
   <section class="card">
     <div class="row" data-k="players"><h2>Players</h2><div class="seg"></div></div>
     <div class="row" data-k="level"><h2>Rivals</h2><div class="seg"></div></div>
@@ -90,13 +91,15 @@ button:focus-visible{outline:4px solid var(--red);outline-offset:3px}
     <div id="how"></div>
   </section>
 </main>
-<div id="over" hidden><section class="card"></section></div>
+<div id="over" hidden><section class="card"></section><p class="spon"><img alt="Merlin AI logo">Sponsored by MerlinAI</p></div>
 <style>
 #menu,#over{position:fixed;inset:0;z-index:4;overflow:auto;touch-action:auto}
 #menu{padding:clamp(18px,4.5vh,52px) clamp(18px,5vw,72px);display:grid;align-content:space-between;justify-items:start;gap:14px;background:linear-gradient(90deg,rgba(20,12,34,.45),transparent 62%)}
 h1{margin:0;white-space:nowrap;font-size:clamp(62px,min(11.5vw,21vh),178px);font-weight:900;font-style:italic;line-height:.8;color:var(--lemon);-webkit-text-stroke:clamp(10px,1.5vw,22px) var(--ink);paint-order:stroke fill;transform:rotate(-3deg);transform-origin:0 50%;padding-top:.12em}
-h1 span{display:block}h1 span+span{color:#fff;margin-left:.42em}
+h1 span{display:inline}h1 span+span{color:#fff}
 .lead{margin:0;font-size:clamp(18px,1.9vw,24px);font-weight:800;color:#fff;background:var(--ink);padding:8px 16px 4px;border-radius:10px}
+.spon{margin:0;display:flex;align-items:center;gap:11px;padding:7px 18px 7px 8px;background:#fff;color:#1e293b;border:3px solid var(--ink);border-radius:16px;font-size:19px;font-weight:800;line-height:1;white-space:nowrap}.spon img{width:40px;height:40px;border-radius:10px;display:block}
+#over{align-content:safe center;gap:14px}
 .card{background:var(--paper);border:4px solid var(--ink);border-radius:22px;padding:20px 22px;box-shadow:0 8px 0 rgba(43,26,46,.4);width:min(600px,100%)}
 .row{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;margin-bottom:9px}
 .row h2{margin:4px 0 0;font-size:16px;font-weight:800}
@@ -110,7 +113,7 @@ h1 span{display:block}h1 span+span{color:#fff;margin-left:.42em}
 #how p{margin:0;display:flex;flex-wrap:wrap;gap:5px 12px;align-items:center}#how span{display:inline-flex;gap:5px;align-items:center}
 #over{display:grid;place-items:center;padding:20px;background:rgba(43,26,46,.45)}
 #over h2{margin:0;font-size:clamp(34px,6vw,54px);font-weight:900;font-style:italic;line-height:1}
-#over .fin{display:flex;align-items:center;justify-content:center;gap:14px;font-size:64px;font-weight:900;line-height:1;margin:14px 0 8px}
+#over .fin{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:14px;font-size:64px;font-weight:900;line-height:1;margin:14px 0 8px}
 #over .fin i{font-style:normal;font-size:17px;font-weight:800;padding:11px 13px 6px;border:3px solid var(--ink);border-radius:10px;line-height:1.1}
 #over ul{list-style:none;margin:0 0 12px;padding:0;font-weight:700;display:grid;gap:3px}
 #over li{display:flex;gap:9px;align-items:center}#over li i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);flex:none}
@@ -126,12 +129,13 @@ h1 span{display:block}h1 span+span{color:#fff;margin-left:.42em}
 #pad .shoot{right:0;bottom:54px;width:88px;height:88px;background:var(--red);color:#fff;font-size:17px}#pad .pass{right:92px;bottom:20px;background:var(--lemon)}#pad .lob{right:86px;bottom:100px}#pad .burst{right:22px;bottom:-14px;height:60px;width:60px}#pad .through{right:160px;bottom:56px;width:60px;height:60px}
 @media (max-width:1080px){#keys{font-size:12px;gap:9px}}
 @media (max-width:860px){.clock{left:16px;top:78px}#mood{top:140px;font-size:14px}#tip{margin-top:44px}.score i{padding:0 9px;font-size:15px}.tools button{padding:4px 9px 0;font-size:13px}.tools{gap:5px}#tip{top:140px}#bcam,#bsky{display:none}}
-@media (max-width:480px){.row{grid-template-columns:62px minmax(0,1fr)}.seg button{font-size:13px}.card{padding:16px 14px}.score b{width:40px;font-size:30px}}
-@media (min-width:1000px) and (max-height:760px){#menu{grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center}#menu .lead{grid-row:2;align-self:start}#menu .card{grid-column:2;grid-row:1/3;width:520px}}
-@media (max-width:999px) and (max-height:520px){#menu{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-content:start}#menu .card{grid-column:2;grid-row:1/3}#menu .lead{align-self:start;font-size:16px}h1{font-size:60px}}
+@media (max-width:480px){#over .fin{font-size:46px;gap:8px}#over .fin i{font-size:14px;padding:9px 9px 5px;white-space:normal}.row{grid-template-columns:62px minmax(0,1fr)}.seg button{font-size:13px}.card{padding:16px 14px}.score b{width:40px;font-size:30px}}
+@media (min-width:1000px) and (max-height:760px){#menu{grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center}#menu .lead{grid-row:2;align-self:start}#menu .spon{grid-row:3;align-self:start}#menu .card{grid-column:2;grid-row:1/4;width:520px}h1{font-size:min(9.2vw,150px)}}
+@media (max-width:999px) and (max-height:520px){#menu{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-content:start}#menu .card{grid-column:2;grid-row:1/4}#menu .lead{align-self:start;font-size:16px}#menu .spon{align-self:start;font-size:15px}.spon img{width:32px;height:32px}h1{font-size:60px}}
 </style>
 <div id="touch" hidden><div id="stick"><i></i></div><div id="pad"><button class="through" data-a="through">Thru</button><button class="lob" data-a="lob">Lob</button><button class="pass" data-a="pass">Pass</button><button class="shoot" data-a="shoot">Shoot</button><button class="burst" data-a="burst">Run</button></div></div>
 
+<script>document.querySelector("#over .spon img").src=document.querySelector("#mlogo").src</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
 <script type="module" src="main.js"></script>
 <script>addEventListener('error',e=>{if(!window.__game){const s=document.querySelector('#load span');if(s)s.textContent='Could not start: '+(e.message||'a file did not load')+'. Try reloading.'}},true)</script>
